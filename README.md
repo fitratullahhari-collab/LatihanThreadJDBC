@@ -218,8 +218,3 @@ Plat `DR 1234 AB` yang sudah ada dicoba disimpan lagi. Database menolak karena k
 <img width="617" height="416" alt="Screenshot 2026-12-19 172242" src="https://github.com/user-attachments/assets/aef8b5d6-ea39-44fa-900d-31ba115848d9" />
 
 
-### 9. Hapus Data
-
-Data DR 3456 GH dipilih, lalu tombol **Hapus** diklik dan dikonfirmasi. Data hilang dari tabel dan jumlah data kembali menjadi 3.
-
-
