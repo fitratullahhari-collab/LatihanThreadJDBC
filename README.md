@@ -152,7 +152,8 @@ Seluruh screenshot disimpan di folder `screenshots/`.
 
 Aplikasi berhasil terhubung ke database `db_rental` dan menampilkan 3 data contoh.
 
-![Tampilan awal]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 171019.png
+<img width="617" height="413" alt="Screenshot 2026-12-19 171019" src="https://github.com/user-attachments/assets/4f811b7b-dbb7-4e32-b12b-5a516548b795" />
+
 
 ### 2. Simpan Data
 
@@ -160,11 +161,13 @@ Form diisi dengan data kendaraan baru (DR 3456 GH, Suzuki Ertiga, Mobil, 300000)
 
 Sebelum disimpan:
 
-![Simpan - sebelum]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 171358.png
+<img width="619" height="413" alt="Screenshot 2026-12-19 171358" src="https://github.com/user-attachments/assets/2a2c5870-273b-4af3-9ace-89c8c4653423" />
+
 
 Sesudah disimpan, data ke-4 muncul di tabel:
 
-![Simpan - sesudah]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 171445.png
+<img width="619" height="413" alt="Screenshot 2026-12-19 171445" src="https://github.com/user-attachments/assets/1bd5b5fa-9e91-4991-bafb-84bd253d6572" />
+
 
 ### 3. Ubah Data
 
@@ -172,44 +175,51 @@ Baris ke-4 dipilih, tarif diganti menjadi 320000, lalu tombol **Ubah** diklik.
 
 Sebelum diubah:
 
-![Ubah - sebelum]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 171538.png
+<img width="620" height="413" alt="Screenshot 2026-12-19 171538" src="https://github.com/user-attachments/assets/dccf9e64-ec96-4827-8979-dbdc1ac15740" />
+
 
 Sesudah diubah, tarif di tabel menjadi 320000:
 
-![Ubah - sesudah]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 171556.png
+<img width="616" height="411" alt="Screenshot 2026-12-19 171556" src="https://github.com/user-attachments/assets/bb5008e0-6754-41d6-84b8-78b5f0a64908" />
+
 
 ### 4. Cari Data
 
 Kata kunci `Toyota` diketik pada kolom cari, lalu tombol **Cari** diklik. Hanya 1 data yang cocok.
 
-![Cari data]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 171634.png
+<img width="619" height="414" alt="Screenshot 2026-12-19 171634" src="https://github.com/user-attachments/assets/4f3245cc-85ce-4444-b333-3a0dc6c8fe37" />
+
 
 ### 5. Muat Ulang
 
 Tombol **Muat Ulang** diklik, sehingga seluruh data tampil kembali.
 
-![Muat ulang]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 171801.png
+<img width="631" height="416" alt="Screenshot 2026-12-19 171801" src="https://github.com/user-attachments/assets/90fbe29e-7925-467b-b620-48c2f2068d19" />
+
 
 ### 6. Validasi Field Kosong
 
 Field Merk dikosongkan lalu tombol **Simpan** diklik. Aplikasi menampilkan peringatan dan data tidak disimpan.
 
-![Validasi kosong]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 171958.png
+<img width="626" height="409" alt="Screenshot 2026-12-19 171958" src="https://github.com/user-attachments/assets/91fd2631-ce9d-486f-825b-ff30a2ebe1ec" />
+
 
 ### 7. Validasi Tarif Bukan Angka
 
 Tarif diisi `abc` lalu tombol **Simpan** diklik. Aplikasi menampilkan peringatan.
 
-![Validasi angka]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 172136.png
+<img width="620" height="413" alt="Screenshot 2026-12-19 172136" src="https://github.com/user-attachments/assets/b2c37903-2f37-445e-9c1b-b54af96c842c" />
+
 
 ### 8. Plat Nomor Duplikat (Rollback)
 
 Plat `DR 1234 AB` yang sudah ada dicoba disimpan lagi. Database menolak karena kolom `plat_nomor` bersifat `UNIQUE`, transaksi di-`rollback`, dan jumlah data tidak bertambah.
 
-![Duplikat]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 172242.png
+<img width="617" height="416" alt="Screenshot 2026-12-19 172242" src="https://github.com/user-attachments/assets/aef8b5d6-ea39-44fa-900d-31ba115848d9" />
+
 
 ### 9. Hapus Data
 
 Data DR 3456 GH dipilih, lalu tombol **Hapus** diklik dan dikonfirmasi. Data hilang dari tabel dan jumlah data kembali menjadi 3.
 
-![Hapus data]c:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-19 172339.png
+
